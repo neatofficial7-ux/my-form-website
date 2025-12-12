@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(to bottom right, #7a8ba0, #c3c7cc);
+            font-family: Arial, sans-serif;
+        }
+
+        
+        form {
+            background: linear-gradient(to bottom right, #d0d8e0, #f0f2f5);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            max-width: 600px;
+            width: 100%;      
+            margin: auto;
+            box-sizing: border-box;
+        }
+
+        fieldset {
+            border: 1px solid #555;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 8px;
+        }
+
+        legend, h1 {
+            color: #2b3d50;
+        }
+
+       
+        input[type="text"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #777;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            border: none;
+            background: #2b3d50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: #1d2c3a;
+        }
+
+        
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            form {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 22px;
+                text-align: center;
+            }
+
+            fieldset {
+                padding: 10px;
+            }
+
+            label {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    
+
+<form>
+    <fieldset>
+        <h1>Basic HTML Form</h1>
+
+        <fieldset>
+            <legend>Name</legend>    
+            <label for="firstname">First Name</label>
+            <input type="text" name="firstname">
+
+            <label for="lastname">Last Name</label>
+            <input type="text" name="lastname">
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Questions</legend>    
+
+            <label>Choose a drink:</label><br>
+            <input type="radio" name="drink" value="coffee"> Coffee <br>
+            <input type="radio" name="drink" value="tea"> Tea <br>
+            <input type="radio" name="drink" value="hot chocolate"> Hot Chocolate <br><br>
+
+            <label>What ice cream do you like?</label><br>
+
+            <input type="checkbox" name="icecream" value="Chocolate"> Chocolate <br>
+            <input type="checkbox" name="icecream" value="Chocolate Pudding"> Chocolate Pudding <br>
+            <input type="checkbox" name="icecream" value="Chocolate Peanut Butter"> Chocolate Peanut Butter <br>
+            <input type="checkbox" name="icecream" value="Vanilla"> Vanilla <br>
+            <input type="checkbox" name="icecream" value="Strawberry"> Strawberry <br><br>
+
+            <label for="school">Select a school:</label>
+            <select id="school">
+                <option value="Harvard">Harvard</option>
+                <option value="Herald">Herald</option>
+            </select>
+
+            <label>Please provide comments:</label>
+            <textarea rows="3"></textarea>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+    </fieldset>
+</form>
+
+</body>
+</html>
